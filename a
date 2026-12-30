@@ -1,1 +1,19 @@
-.gitignore
+# Denegación por defecto. Solo admitir rutas del inventario revisado.
+*
+!*/
+!/.gitignore
+!/README.md
+!/.github/workflows/m02-ios.yml
+!/Mobile/iOS/MyV380Local/Domain/Camera.swift
+!/Mobile/iOS/MyV380Local/Domain/Contracts.swift
+!/Mobile/iOS/MyV380Local/Media/LocalPlayer.swift
+!/Mobile/iOS/MyV380Local/MyV380Local.xcodeproj/project.pbxproj
+!/Mobile/iOS/MyV380Local/MyV380Local.xcodeproj/xcshareddata/xcschemes/MyV380Local.xcscheme
+!/Mobile/iOS/MyV380Local/MyV380LocalApp.swift
+!/Mobile/iOS/MyV380Local/Resources/Info.plist
+!/Mobile/iOS/MyV380Local/Resources/Patron.mp4
+!/Mobile/iOS/MyV380Local/Sessions/CameraSession.swift
+!/Mobile/iOS/MyV380Local/Views/Diagnostics.swift
+!/Mobile/iOS/MyV380Local/Views/Enrollment.swift
+!/Mobile/iOS/MyV380Local/Views/Home.swift
+!/Mobile/iOS/MyV380Local/Views/PlayerView.swift
